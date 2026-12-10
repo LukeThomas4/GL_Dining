@@ -6,7 +6,7 @@ const pages = [
   ["menu", "Menu"],
   ["happy-hour", "Happy Hour"],
   ["contact", "Visit"],
-  ["apply", "Jobs"],
+  ["apply", "Apply"],
   ["search", "Search"]
 ];
 
@@ -42,7 +42,7 @@ footer.innerHTML = `
       <ul>
         <li><a href="about.html">About GL Dining</a></li>
         <li><a href="contact.html">Hours &amp; contact</a></li>
-        <li><a href="apply.html">Jobs</a></li>
+        <li><a href="apply.html">Apply</a></li>
       </ul>
     </div>
   </div>
