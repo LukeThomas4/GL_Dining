@@ -397,6 +397,36 @@ input[type="checkbox"] {
     margin-block: 1.8rem;
 }
 
+.menu-photos h2 {
+    margin-top: 0;
+}
+
+.menu-photo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+    .menu-photo-grid figure {
+        margin: 0;
+    }
+
+    .menu-photo-grid img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border: 1px solid var(--line);
+        border-radius: .45rem;
+        background: #fff;
+    }
+
+    .menu-photo-grid figcaption {
+        margin-top: .5rem;
+        color: var(--muted);
+        font-weight: 700;
+        text-align: center;
+    }
+
 .menu-items, .search-results {
     padding: 0;
     list-style: none;
@@ -574,6 +604,10 @@ input[type="checkbox"] {
 
     .search-form {
         flex-wrap: wrap;
+    }
+
+    .menu-photo-grid {
+        grid-template-columns: 1fr;
     }
 
         .search-form label {
