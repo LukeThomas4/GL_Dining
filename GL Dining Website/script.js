@@ -3,7 +3,6 @@
 const pages = [
   ["index", "Home"],
   ["library", "The Library"],
-  ["blu", "Blu"],
   ["menu", "Menu"],
   ["happy-hour", "Happy Hour"],
   ["contact", "Visit"],
@@ -42,7 +41,6 @@ footer.innerHTML = `
       <strong>Explore</strong>
       <ul>
         <li><a href="about.html">About GL Dining</a></li>
-        <li><a href="blu.html">Blu’s history</a></li>
         <li><a href="contact.html">Hours &amp; contact</a></li>
         <li><a href="apply.html">Jobs</a></li>
       </ul>
@@ -84,12 +82,6 @@ const photos = [
     caption: "The Library’s draft taps",
     credit: "Travel Oklahoma",
     source: "https://www.travelok.com/listings/view.profile/id.4518"
-  },
-  {
-    url: "https://assets.simpleviewinc.com/simpleview/image/upload/c_fill%2Cf_jpg%2Ch_400%2Cq_65%2Cw_640/v1/crm/normanok/472558785_9746499455364483_4500721664787133641_n_DD156A1E-9532-3FCF-EC2C0E596936FF19-dd156940cbb67f5_dd156f39-9bcc-2138-d825398ad201e261.jpg",
-    alt: "The blue neon sign on Blu’s former storefront",
-    caption: "Blu’s former downtown storefront",
-    credit: "View photo from Visit Norman"
   }
 ];
 
@@ -235,7 +227,7 @@ if (searchForm) {
     }
 
     status.textContent = count === 0
-      ? "No pages match. Try menu, hours or Blu."
+      ? "No pages match. Try menu, hours or jobs."
       : `${count} ${count === 1 ? "page" : "pages"}`;
   }
 
